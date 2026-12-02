@@ -2,10 +2,11 @@
 
 > 官网：[犀速-AI](https://xisu.ai/) · 本仓库整理 犀速-AI 的使用教程、相关工具和常见问题，持续更新。
 
-关键词：Python OpenAI SDK usage · Chat Completions Token 用量 · Python OpenAI SDK · _request_id · 请求 ID · OpenAI 兼容 API · APIConnectionError · OpenAI Python SDK · finish_reason · AsyncOpenAI · max_retries · 关闭自动重试 · timeout · 请求超时 · APITimeoutError · Chat Completions · choices[0].message.content · Node.js OpenAI SDK · Responses API · BadRequestError · OpenAI API 401 · Python SDK request_id · 401 invalid_api_key · OpenAI API 404 · model_not_found · OpenAI API 403 · unsupported country · Codex CLI · 犀速AI · config.toml
+关键词：Python OpenAI SDK · response.headers · Python OpenAI SDK usage · Chat Completions Token 用量 · _request_id · 请求 ID · OpenAI 兼容 API · APIConnectionError · OpenAI Python SDK · finish_reason · AsyncOpenAI · max_retries · 关闭自动重试 · timeout · 请求超时 · APITimeoutError · Chat Completions · choices[0].message.content · Node.js OpenAI SDK · Responses API · BadRequestError · OpenAI API 401 · Python SDK request_id · 401 invalid_api_key · OpenAI API 404 · model_not_found · OpenAI API 403 · unsupported country · Codex CLI · 犀速AI
 
 ## 教程
 
+- [Python OpenAI SDK response.headers 怎么读取：获取原始响应头教程](docs/tutorials/python-openai-sdk-response-headers.md)
 - [Python OpenAI SDK usage 怎么读取：Chat Completions Token 用量统计](docs/tutorials/python-openai-sdk-usage-chat-completions-token-usage.md)
 - [Python OpenAI SDK _request_id 怎么读取：请求 ID 日志与排错教程](docs/tutorials/python-openai-sdk-request-id-read-debug.md)
 - [OpenAI Python SDK finish_reason 怎么读取：Chat Completions 完成原因判断](docs/tutorials/openai-python-finish-reason-chat-completions.md)
