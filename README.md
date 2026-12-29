@@ -2,10 +2,11 @@
 
 > 官网：[犀速-AI](https://xisu.ai/) · 本仓库整理 犀速-AI 的使用教程、相关工具和常见问题，持续更新。
 
-关键词：Python OpenAI SDK · OpenAI 流式输出 · delta.content · Chat Completions · stream=True · 流式响应文本拼接 · api_key · default_headers · OPENAI_BASE_URL · response.headers · Python OpenAI SDK usage · Chat Completions Token 用量 · _request_id · 请求 ID · OpenAI 兼容 API · APIConnectionError · OpenAI Python SDK · finish_reason · AsyncOpenAI · max_retries · 关闭自动重试 · timeout · 请求超时 · APITimeoutError · choices[0].message.content · Node.js OpenAI SDK · Responses API · BadRequestError · OpenAI API 401 · Python SDK request_id
+关键词：Node.js OpenAI SDK · OPENAI_BASE_URL · Python OpenAI SDK · OpenAI 流式输出 · delta.content · Chat Completions · stream=True · 流式响应文本拼接 · api_key · default_headers · response.headers · Python OpenAI SDK usage · Chat Completions Token 用量 · _request_id · 请求 ID · OpenAI 兼容 API · APIConnectionError · OpenAI Python SDK · finish_reason · AsyncOpenAI · max_retries · 关闭自动重试 · timeout · 请求超时 · APITimeoutError · choices[0].message.content · Responses API · BadRequestError · OpenAI API 401 · Python SDK request_id
 
 ## 教程
 
+- [Node.js OpenAI SDK OPENAI_BASE_URL 不生效：环境变量与 baseURL 配置核查](docs/tutorials/nodejs-openai-sdk-openai-base-url.md)
 - [Python OpenAI SDK 流式输出怎么读取：delta.content 为空与文本拼接教程](docs/tutorials/python-openai-sdk-streaming-delta-content.md)
 - [Python OpenAI SDK api_key 怎么设置：环境变量与显式参数](docs/tutorials/python-openai-sdk-api-key-setting.md)
 - [Python OpenAI SDK default_headers 怎么设置：为兼容 API 添加请求头](docs/tutorials/python-openai-sdk-default-headers.md)
