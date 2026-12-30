@@ -2,7 +2,7 @@
 
 > 官网：[犀速-AI](https://xisu.ai/) · 本仓库整理 犀速-AI 的使用教程、相关工具和常见问题，持续更新。
 
-关键词：Node.js OpenAI SDK · OPENAI_BASE_URL · Python OpenAI SDK · OpenAI 流式输出 · delta.content · Chat Completions · stream=True · 流式响应文本拼接 · api_key · default_headers · response.headers · Python OpenAI SDK usage · Chat Completions Token 用量 · _request_id · 请求 ID · OpenAI 兼容 API · APIConnectionError · OpenAI Python SDK · finish_reason · AsyncOpenAI · max_retries · 关闭自动重试 · timeout · 请求超时 · APITimeoutError · choices[0].message.content · Responses API · BadRequestError · OpenAI API 401 · Python SDK request_id
+关键词：Python OpenAI SDK · NotFoundError · 404 错误 · OpenAI 兼容 API · Node.js OpenAI SDK · OPENAI_BASE_URL · OpenAI 流式输出 · delta.content · Chat Completions · stream=True · 流式响应文本拼接 · api_key · default_headers · response.headers · Python OpenAI SDK usage · Chat Completions Token 用量 · _request_id · 请求 ID · APIConnectionError · OpenAI Python SDK · finish_reason · AsyncOpenAI · max_retries · 关闭自动重试 · timeout · 请求超时 · APITimeoutError · choices[0].message.content · Responses API · BadRequestError
 
 ## 教程
 
@@ -39,6 +39,7 @@
 
 ## 常见问题
 
+- [Python OpenAI SDK NotFoundError 怎么处理：404 错误字段读取与排查](docs/faq/python-openai-sdk-notfounderror-404-troubleshooting.md)
 - [Python OpenAI SDK APIConnectionError 怎么排查：Base URL、代理与超时定位指南](docs/faq/python-openai-sdk-apiconnectionerror-troubleshooting.md)
 - [Node.js OpenAI SDK 401 invalid_api_key：request ID 读取与排查](docs/faq/nodejs-openai-sdk-401-invalid-api-key-request-id.md)
 - [OpenAI API 404 model_not_found 怎么解决：模型名称与 Base URL 排查指南](docs/faq/openai-api-404-model-not-found.md)
